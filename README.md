@@ -47,8 +47,9 @@ Proje, hem matematiği ve arka plandaki algoritmaları (**Teorik Katman**) hem d
 | ✅ | [**11-CNNDeepDive.ipynb**](./11-CNNDeepDive.ipynb) | **CNN Derinlemesine İnceleme:** 4D tensör anatomisi `[B, C, H, W]`, `nn.Conv2d` parametreleri, uzamsal boyut formülü ($O = \lfloor\frac{W-K+2P}{S}\rfloor + 1$), `nn.MaxPool2d` ve `hidden_units * 8 * 8` sınıflandırıcı bağlantısı. |
 | ✅ | [**12-Desert101.ipynb**](./12-Desert101.ipynb) | **Özel Veri Seti (Custom Dataset) & CNN:** Food-101 (Desert101), `ImageFolder`, `torchinfo` model özeti, modüler `train_step`/`test_step`, tekil görsel çıkarımı (`inference`) ve Veri Artırma (Data Augmentation) deneyi (Model 0: %35.34 -> Model 1 Zirve: %51.76). |
 | ✅ | [**13-TensorboardExample.ipynb**](./13-TensorboardExample.ipynb) | **Deney Takibi (Experiment Tracking) & Modüler PyTorch:** `SummaryWriter`, `add_scalars`, `add_graph`, PyCharm modüler fonksiyon yapısı (`create_dataloaders`, `train`) ve hiperparametre kıyaslaması (`hidden_units=10` vs `32`). |
-| 🔄 | **14 - Transfer Learning (Transfer Öğrenme)** | *(İşlenecek)* Önceden eğitilmiş modeller (ResNet, EfficientNet vb.), Feature Extraction ve Fine-Tuning. |
-| 🔄 | **15-16 - İleri Seviye PyTorch & Deployment** | *(İşlenecek)* Gerçek hayat uçtan uca derin öğrenme projeleri ve yayınlama. |
+| ✅ | [**14-TransferLearningImageWoof.ipynb**](./14-TransferLearningImageWoof.ipynb) | **Transfer Learning (Transfer Öğrenme):** `EfficientNet_B0` (`weights.transforms()`), Feature Extraction (`requires_grad=False`), `model.classifier` uyarlaması (`12,810` eğitilebilir parametre) ve 10 köpek ırkında (`ImageWoof200`) **%89.79 Test Doğruluğu**. |
+| ✅ | [**HomeworkTransferLearning.ipynb**](./HomeworkTransferLearning.ipynb) | **Ödev & Lab (`ResNet50` Transfer Learning):** `Desert101` tatlı veri setinde sıfırdan `TinyVGG` (%35.34 son / %51.76 zirve) ile 50 katmanlı `ResNet50` (`model.fc`, `8,196` eğitilebilir parametre) kıyaslaması (**%85.02 Test / %97.50 Eğitim Doğruluğu**). |
+| 🔄 | **15-16 - Doğal Dil İşleme (NLP) & Transformer Mimarileri** | *(İşlenecek)* RNN, LSTM, Word Embeddings, Attention Mekanizması ve GPT/LLM mimarileri. |
 
 ---
 
