@@ -49,7 +49,9 @@ Proje, hem matematiği ve arka plandaki algoritmaları (**Teorik Katman**) hem d
 | ✅ | [**13-TensorboardExample.ipynb**](./13-TensorboardExample.ipynb) | **Deney Takibi (Experiment Tracking) & Modüler PyTorch:** `SummaryWriter`, `add_scalars`, `add_graph`, PyCharm modüler fonksiyon yapısı (`create_dataloaders`, `train`) ve hiperparametre kıyaslaması (`hidden_units=10` vs `32`). |
 | ✅ | [**14-TransferLearningImageWoof.ipynb**](./14-TransferLearningImageWoof.ipynb) | **Transfer Learning (Transfer Öğrenme):** `EfficientNet_B0` (`weights.transforms()`), Feature Extraction (`requires_grad=False`), `model.classifier` uyarlaması (`12,810` eğitilebilir parametre) ve 10 köpek ırkında (`ImageWoof200`) **%89.79 Test Doğruluğu**. |
 | ✅ | [**HomeworkTransferLearning.ipynb**](./HomeworkTransferLearning.ipynb) | **Ödev & Lab (`ResNet50` Transfer Learning):** `Desert101` tatlı veri setinde sıfırdan `TinyVGG` (%35.34 son / %51.76 zirve) ile 50 katmanlı `ResNet50` (`model.fc`, `8,196` parametre, **%85.02 Test**) ve `ResNet50_V2` (`MPS` GPU + `Dropout(0.3)` + `Augmentation`, **%88.14 Test Doğruluğu**) kıyaslaması. |
-| 🔄 | **15-16 - Doğal Dil İşleme (NLP) & Transformer Mimarileri** | *(İşlenecek)* RNN, LSTM, Word Embeddings, Attention Mekanizması ve GPT/LLM mimarileri. |
+| ✅ | [**15-VisionTransformer-Desert101.ipynb**](./15-VisionTransformer-Desert101.ipynb) | **Vision Transformer (ViT) — Desert101:** Google *"An Image is Worth 16x16 Words"* makalesinin sıfırdan PyTorch uygulaması (`PatchEmbedding`, `Class Token`, `Position Embedding`, `Multi-Head Attention`, `MLPBlock`) vs hazır `vit_b_16` (`model.heads`, **%90.71 Test Doğruluğu**). |
+| ✅ | [**15-VisionTransformer-Caltech101.ipynb**](./15-VisionTransformer-Caltech101.ipynb) | **Vision Transformer (ViT) — Caltech101 (101 Sınıf):** 101 nesne sınıfında sıfırdan `ViT` (%10.03) vs önceden eğitilmiş `vit_b_16` Transfer Learning (5 Epoch: **%94.32 Test / %97.78 Eğitim Doğruluğu**). |
+| 🔄 | **16 - ShakespeareGPT (Decoder-Only LLM)** | *(İşlenecek)* Tokenizer, Embedding, Causal Self-Attention, Temperature ve sıfırdan GPT metin üretimi. |
 
 ---
 
